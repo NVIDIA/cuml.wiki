@@ -1,21 +1,5 @@
 This document outlines the complete workflow for managing project issues and pull requests, from initial creation through resolution. It defines the status lifecycle, triage process, and automation rules to ensure issues are properly tracked, actionable, and efficiently directed to the right people.
 
-## Table of Contents
-
-- [Why Issue Management Matters](#why-issue-management-matters)
-- [Issue Status Lifecycle](#issue-status-lifecycle)
-- [Pull Request Status](#pull-request-status)
-- [Issue Triage Process](#issue-triage-process)
-  - [Core Responsibilities](#core-responsibilities)
-  - [Initial Issue Assessment](#initial-issue-assessment)
-  - [Ongoing Issue Management](#ongoing-issue-management)
-  - [Escalation Guidelines](#escalation-guidelines)
-- [Daily Workflow for weekly triage manager](#daily-workflow-for-weekly-triage-manager)
-- [Best Practices](#best-practices)
-- [Status Automations](#status-automations)
-  - [Current Automations](#current-automations)
-  - [Future Automations](#future-automations)
-
 ## Why Issue Management Matters
 
 Effective issue management helps us:
