@@ -1,5 +1,3 @@
-# Project Issue Management and Workflow
-
 This document outlines the complete workflow for managing project issues and pull requests, from initial creation through resolution. It defines the status lifecycle, triage process, and automation rules to ensure issues are properly tracked, actionable, and efficiently directed to the right people.
 
 ## Table of Contents
