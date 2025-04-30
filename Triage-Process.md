@@ -51,6 +51,24 @@ Each issue must have one of the following statuses:
 
 Pull requests can be in one of four states: "In Progress", "Needs Review", "Blocked", or "Done". The PR status should be kept in sync with the corresponding issue's status (e.g., if a pr is in status "Needs Review", its issue should also be "Needs Review"). This synchronization will be automated in the future.
 
+## When to Create Issues
+
+All PRs should be associated with an issue. Exceptions include trivial PRs where creating the issue would take longer than creating the PR itself (e.g., fixing a typo).
+It is perfectly acceptable to create an issue after creating the PR.
+
+### Sub-issues
+
+Create sub-issues when:
+- A pull request only addresses part of a larger issue and you need to track progress towards the parent issue
+- The work is a clear subset of a larger task that needs to be broken down
+- Multiple developers need to work on different parts of a larger feature
+
+Sub-issues should be:
+- Linked to the parent issue using GitHub's issue linking interface
+- Given short but descriptive titles that clearly indicate their scope
+- Brief in description - one or two sentences is usually sufficient
+- Used primarily to track progress and dependencies for the parent issue
+
 ## Issue Triage Process
 
 ### Core Responsibilities
