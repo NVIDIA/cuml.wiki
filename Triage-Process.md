@@ -88,7 +88,15 @@ _The issue triage responsibility can be delegated to other team members, typical
    - Look for duplicates using search
    - Close immediately if resolved/invalid/duplicate with a message politely stating the reason
 
-2. **Issue Type Classification**
+2. **Requester Classification**
+   - Set the "Requester" field for all feature requests with one of the following values:
+     - **Product**: Request from product management
+     - **Internal**: Request originated within NVIDIA but outside the team
+     - **External**: Request from outside NVIDIA
+   - In case of multiple matches, select the highest one in the list above (Product > Internal > External)
+   - This classification helps prioritize and track the source of feature requests
+
+3. **Issue Type Classification**
    - **Bug**: Something not working as expected
      - Examples: Crashes, incorrect results, performance regressions, CI failures, etc.
    - **Enhancement**: Request for new functionality
@@ -97,7 +105,7 @@ _The issue triage responsibility can be delegated to other team members, typical
      - Essentially anything that is actionable, but does not require a change to the code or docs.
      - When in doubt between Bug/Task, classify as Bug
 
-3. **Title and Description Review**
+4. **Title and Description Review**
    - Make titles descriptive and specific
    - Do not add any prefixes (they are redundant with issue type) except for "Proposal:"
    - Examples:
@@ -108,7 +116,7 @@ _The issue triage responsibility can be delegated to other team members, typical
      - Bad: "need help with mgpu knn training (dask)"
      - Good: "How to configure KneighborsClassifier for multi-GPU training with dask"
 
-4. **Making Issues Actionable**
+5. **Making Issues Actionable**
 
    For Bug Reports:
    - Ensure reproduction steps are clear and complete
@@ -126,7 +134,7 @@ _The issue triage responsibility can be delegated to other team members, typical
    - Gather necessary context for answering
    - Answer the question or try to find someone who can
 
-5. **Initial Response**
+6. **Initial Response**
    - Comment on the issue to acknowledge it
    - Express appreciation for the report/question
    - This is especially important for user questions or requests
