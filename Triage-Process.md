@@ -37,6 +37,11 @@ Each issue must have one of the following statuses:
   - Pull request is open and requires code review
   - Waiting on reviewers to provide feedback
 
+- **Approved**
+  - Implementation has received all necessary approvals
+  - Pull request is ready to be merged
+  - If there are unrelated CI blockers preventing the merge, status can be changed to "Blocked"
+
 - **Blocked**
   - Cannot proceed due to external dependency or blocker
   - Clearly documented what is blocking progress
@@ -49,7 +54,7 @@ Each issue must have one of the following statuses:
 
 ## Pull Request Status
 
-Pull requests can be in one of four states: "In Progress", "Needs Review", "Blocked", or "Done". The PR status should be kept in sync with the corresponding issue's status (e.g., if a pr is in status "Needs Review", its issue should also be "Needs Review"). This synchronization will be automated in the future.
+Pull requests can be in one of five states: "In Progress", "Needs Review", "Approved", "Blocked", or "Done". The PR status should be kept in sync with the corresponding issue's status (e.g., if a pr is in status "Needs Review", its issue should also be "Needs Review"). This synchronization will be automated in the future.
 
 ## When to Create Issues
 
