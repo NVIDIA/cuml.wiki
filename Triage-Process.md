@@ -95,10 +95,10 @@ _The issue triage responsibility can be delegated to other team members, typical
 
 2. **Requester Classification**
    - Set the "Requester" field for all feature requests with one of the following values:
-     - **Product**: Request from product management
+     - **Partner/Customer**: Request from a partner or customer
      - **Internal**: Request originated within NVIDIA but outside the team
-     - **External**: Request from outside NVIDIA
-   - In case of multiple matches, select the highest one in the list above (Product > Internal > External)
+     - **External**: Request from outside NVIDIA with no formal relationship
+   - In case of multiple matches, select the highest one in the list above (Partner/Customer > Internal > External)
    - This classification helps prioritize and track the source of feature requests
 
 3. **Issue Type Classification**
