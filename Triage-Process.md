@@ -102,16 +102,7 @@ _The issue triage responsibility can be delegated to other team members, typical
      - Essentially anything that is actionable, but does not require a change to the code or docs.
      - When in doubt between Bug/Task, classify as Bug
 
-3. **Requester Classification**
-   - Set the "Requester" field for all feature requests with one of the following values:
-     - **Partner/Customer**: Request from a partner or customer
-     - **Internal**: Request originated within NVIDIA but outside the team
-     - **External**: Request from outside NVIDIA with no formal relationship
-   - In doubt, leave it empty.
-   - In case of multiple matches, select the highest one in the list above (Partner/Customer > Internal > External)
-   - This classification helps prioritize and track the source of feature requests
-
-4. **Title and Description Review**
+3. **Title and Description Review**
    - Make titles descriptive and specific
    - Do not add any prefixes (they are redundant with issue type) except for "Proposal:"
    - Examples:
@@ -121,6 +112,15 @@ _The issue triage responsibility can be delegated to other team members, typical
      - Good: "Proposal: Add support for weighted KNN classification"
      - Bad: "need help with mgpu knn training (dask)"
      - Good: "How to configure KneighborsClassifier for multi-GPU training with dask"
+
+4. **Requester Classification**
+   - Set the "Requester" field for all feature requests with one of the following values:
+     - **Partner/Customer**: Request from a partner or customer
+     - **Internal**: Request originated within NVIDIA but outside the team
+     - **External**: Request from outside NVIDIA with no formal relationship
+   - In doubt, leave it empty.
+   - In case of multiple matches, select the highest one in the list above (Partner/Customer > Internal > External)
+   - This classification helps prioritize and track the source of feature requests
 
 5. **Making Issues Actionable**
 
