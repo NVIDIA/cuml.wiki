@@ -93,16 +93,7 @@ _The issue triage responsibility can be delegated to other team members, typical
    - Look for duplicates using search
    - Close immediately if resolved/invalid/duplicate with a message politely stating the reason
 
-2. **Requester Classification**
-   - Set the "Requester" field for all feature requests with one of the following values:
-     - **Partner/Customer**: Request from a partner or customer
-     - **Internal**: Request originated within NVIDIA but outside the team
-     - **External**: Request from outside NVIDIA with no formal relationship
-   - In doubt, leave it empty.
-   - In case of multiple matches, select the highest one in the list above (Partner/Customer > Internal > External)
-   - This classification helps prioritize and track the source of feature requests
-
-3. **Issue Type Classification**
+2. **Issue Type Classification**
    - **Bug**: Something not working as expected
      - Examples: Crashes, incorrect results, performance regressions, CI failures, etc.
    - **Enhancement**: Request for new functionality
@@ -110,6 +101,15 @@ _The issue triage responsibility can be delegated to other team members, typical
    - **Task**: User support requests / benchmark requests
      - Essentially anything that is actionable, but does not require a change to the code or docs.
      - When in doubt between Bug/Task, classify as Bug
+
+3. **Requester Classification**
+   - Set the "Requester" field for all feature requests with one of the following values:
+     - **Partner/Customer**: Request from a partner or customer
+     - **Internal**: Request originated within NVIDIA but outside the team
+     - **External**: Request from outside NVIDIA with no formal relationship
+   - In doubt, leave it empty.
+   - In case of multiple matches, select the highest one in the list above (Partner/Customer > Internal > External)
+   - This classification helps prioritize and track the source of feature requests
 
 4. **Title and Description Review**
    - Make titles descriptive and specific
