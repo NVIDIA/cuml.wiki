@@ -1,3 +1,3 @@
 ## Content
 
-- [Triage Process](/Triage-Process)
+- [Triage Process](wiki/Triage-Process)
