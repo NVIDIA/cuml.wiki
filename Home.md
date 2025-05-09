@@ -1,1 +1,3 @@
-Welcome to the cuml wiki!
+## Content
+
+- [Triage Process](../Triage-Process)
