@@ -23,9 +23,9 @@ Each issue must have one of the following statuses:
   - Should be followed up on if no response after 1 week
 
 - **Todo**
-  - Issue is properly triaged and ready for development
-  - Has all necessary information and clear acceptance criteria
-  - Applied manually by project lead
+  - Issue is properly triaged, scoped, and ready for development
+  - Has all necessary information, clear acceptance criteria, and appropriate labels
+  - Issues with this status form the backlog and must be assigned to a release before work begins
 
 - **In Progress**
   - Active development work is happening
@@ -180,23 +180,28 @@ Methods of escalation:
 
 ## Daily Workflow for weekly triage manager
 
-To effectively manage your issue management workload, follow these three steps:
+The triage manager is responsible for issues in two states:
+- "Needs Triage": Initial review and categorization
+- "Needs More Information": Following up on information requests
 
-1. Triage each newly created issue with a maximum lookback of 1 week.
+Issues in other states should still be monitored if you're subscribed to them, but they don't require triage action.
 
-   You can use the following search filter to identify these issues:
+### Daily Process
 
-    `is:issue is:open label:"? - Needs Triage" created:>@today-1w sorted:created-asc`
+1. Review "Needs Triage" issues on the [cuML Triage board](https://github.com/orgs/rapidsai/projects/39/views/28):
+   - Assess each issue for validity and completeness
+   - Move to "Todo" if immediately actionable
+   - Move to "Needs More Information" if additional details are required
 
-   This list should be empty by the end of each day.
+2. Review "Needs More Information" issues:
+   - Request additional information if still needed
+   - Escalate to team members if necessary
+   - Move to "Todo" once actionable
 
-2. Review newly updated issues with a maximum lookback of 1 week:
-
-    `is:issue is:open updated:>@today-1w sort:updated-desc`
-
-   Review this list at least once a day.
-
-3. Respond to any other issue that you are subscribed to.
+3. Monitor other subscribed issues:
+   - Respond to any updates or questions
+   - Help unblock issues if possible
+   - Escalate to appropriate team members when needed
 
 ## Best Practices
 
@@ -213,20 +218,19 @@ Remember: The goal is to make issues actionable, not to solve them immediately. 
 
 ### Current Automations
 
-- Issue status "Needs Triage" is automatically applied to all new issues
-- Issue status "Done" is automatically applied when an issue is closed
-- PR status "Done" is automatically applied when a PR is merged
+- New issues, sub-issues, and PRs are automatically added to the project
+- New issues are automatically set to "Needs Triage"
+- When a PR is merged, both the PR and its associated issue are set to "Done"
+- The Release field is automatically updated for PRs and their associated issues based on the target branch
+- PR status is set to "In Progress" when changes are requested
+- PR status is set to "Approved" when approved
+- Issues are automatically closed when set to "Done"
 
 ### Future Automations
 
-- Issue status "Needs Triage" will be automatically applied to all new issues from external sources
-- Issue status "Needs More Information" will be automatically applied when the "information-requested" label is applied
-- Issue status "Todo" will be automatically applied to all new issues from internal sources
-- Issue status "In Progress" will be automatically applied when a PR is linked
-- Issue status "Needs Review" will be automatically applied when a PR is requesting reviews
-- Issue status "Blocked" will be automatically applied when the "blocked" label is applied
-- PR status "In Progress" will be automatically applied when:
-  - PR is opened or updated
-  - PR is moved back from "Needs Review"
-- PR status "Needs Review" will be automatically applied when PR is marked ready for review
-- PR status "Blocked" will be automatically applied when the "blocked" label is applied
+_Some automations under consideration:_
+
+- Sync "Needs More Information" status with the "information-requested" label
+- Sync "Blocked" status with the "blocked" label
+- Set "Todo" status for new issues from contributors
+- Set "In Progress" status when a PR is linked to an issue
