@@ -230,6 +230,8 @@ Remember: The goal is to make issues actionable, not to solve them immediately. 
 
 _Some automations under consideration:_
 
+- Set the PR assignee to its first author
+- Sync PR "priority" with issue "priority"
 - Sync "Needs More Information" status with the "information-requested" label
 - Sync "Blocked" status with the "blocked" label
 - Set "Todo" status for new issues from contributors
