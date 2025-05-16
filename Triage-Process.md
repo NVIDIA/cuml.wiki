@@ -61,18 +61,34 @@ Pull requests can be in one of five states: "In Progress", "Needs Review", "Appr
 All PRs should be associated with an issue. Exceptions include trivial PRs where creating the issue would take longer than creating the PR itself (e.g., fixing a typo).
 It is perfectly acceptable to create an issue after creating the PR.
 
-### Sub-issues
+## Issue Organization
 
-Create sub-issues when:
-- A pull request only addresses part of a larger issue and you need to track progress towards the parent issue
-- The work is a clear subset of a larger task that needs to be broken down
-- Multiple developers need to work on different parts of a larger feature
+We use three main types of issue organization:
 
-Sub-issues should be:
-- Linked to the parent issue using GitHub's issue linking interface
-- Given short but descriptive titles that clearly indicate their scope
-- Brief in description - one or two sentences is usually sufficient
-- Used primarily to track progress and dependencies for the parent issue
+1. **Parent/Sub-issues**
+   - Primary method for organizing work with clear definition of done
+   - Parent tracks progress and provides context; sub-issues can have minimal or empty descriptions
+   - Link using GitHub's issue linking interface
+
+2. **Tracker Issues**
+   - Used for grouping related issues without strict dependencies
+   - Helpful for organizing work by theme or area
+   - More flexible than parent/sub-issues or epics
+
+3. **Epics**
+   - Used for large initiatives spanning multiple releases
+   - Contains multiple independent pieces of work
+   - May involve multiple teams or components
+   - Often represents strategic initiatives or major features
+
+
+### Labels Usage
+
+Labels should primarily be used for:
+- Component identification (e.g., "knn", "svm", "dask")
+- Issue type (e.g., "bug", "enhancement", "task")
+
+Avoid using labels for work organization - use the issue organization methods above instead.
 
 ## Issue Triage Process
 
