@@ -241,12 +241,12 @@ Remember: The goal is to make issues actionable, not to solve them immediately. 
 - PR status is set to "In Progress" when changes are requested
 - PR status is set to "Approved" when approved
 - Issues are automatically closed when set to "Done"
+- The PR assignee is set to the PR author upon first creation
 
 ### Future Automations
 
 _Some automations under consideration:_
 
-- Set the PR assignee to its first author
 - Sync PR "priority" with issue "priority"
 - Sync "Needs More Information" status with the "information-requested" label
 - Sync "Blocked" status with the "blocked" label
