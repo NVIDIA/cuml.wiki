@@ -54,7 +54,7 @@ Each issue must have one of the following statuses:
 
 ## Pull Request Status
 
-Pull requests can be in one of five states: "In Progress", "Needs Review", "Approved", "Blocked", or "Done". The PR status should be kept in sync with the corresponding issue's status (e.g., if a pr is in status "Needs Review", its issue should also be "Needs Review"). This synchronization will be automated in the future.
+Pull requests can be in one of five states: "In Progress", "Needs Review", "Approved", "Blocked", or "Done". It is not necessary to keep the issue status in sync with the PR status. For example, an issue can simply remain in the "In Progress" status while a PR is going through the review cycle.
 
 ## When to Create Issues
 
