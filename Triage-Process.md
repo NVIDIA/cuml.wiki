@@ -112,11 +112,12 @@ _The issue triage responsibility can be delegated to other team members, typical
 2. **Issue Type Classification**
    - **Bug**: Something not working as expected
      - Examples: Crashes, incorrect results, performance regressions, CI failures, etc.
-   - **Enhancement**: Request for new functionality
-     - Examples: New features, API changes, performance improvement
-   - **Task**: User support requests / benchmark requests
-     - Essentially anything that is actionable, but does not require a change to the code or docs.
-     - When in doubt between Bug/Task, classify as Bug
+   - **Enhancement**: User-facing improvements
+     - Examples: New features, performance improvement
+   - **Task**: Everything else
+     - Essentially anything else that is actionable, but not clearly a bug or enhancement.
+
+When in doubt classify as *Task*.
 
 3. **Title and Description Review**
    - Make titles descriptive and specific
