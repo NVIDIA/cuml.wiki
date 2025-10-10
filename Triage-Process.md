@@ -1,1 +1,1 @@
-This page was moved to https://github.com/rapidsai/ml-planning/wiki/Issue-management
+This page was moved to https://github.com/rapidsai/ml-planning/wiki/Issue-Triage-Guide
